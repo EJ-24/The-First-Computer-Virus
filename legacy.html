@@ -11,9 +11,13 @@
   <body>
     <header>
       <!-- Added a placeholder src so the image isn't broken -->
-      <img src="path/to/web-icon.png" alt="web-icon" width="40" height="40" />
-      <h2 class="title">VIRAL HISTORY</h2>
-      <p class="small-title">The Dawn of the Digital Threats</p>
+      <img src="assets/web-icon.png" alt="web-icon" width="40" height="40" />
+
+      <!-- Group the title and subtitle together -->
+      <div class="title-wrapper">
+        <h2 class="title">VIRAL HISTORY</h2>
+        <p class="small-title">The Dawn of the Digital Threats</p>
+      </div>
 
       <nav>
         <ul>
@@ -28,25 +32,49 @@
     </header>
 
     <main>
-      <div class="content-title-container">
-        <h2>THE LEGACY OF THE FIRST VIRUS</h2>
-        <p>
-          Creeper may be simple, but its legacy lingers through generations.
-        </p>
+      <!-- Hero Section (3 Columns) -->
+      <div class="hero-section">
+        <!-- Column 1: Left Text -->
+        <div class="hero-text">
+          <p class="overline">- THE LEGACY</p>
+          <h2 class="hero-title">
+            <span class="title-primary">THE LEGACY OF THE</span><br />
+            <span class="title-accent">FIRST COMPUTER VIRUS</span>
+          </h2>
+          <p class="hero-subtitle">
+            Creeper may be simple, but its legacy is powerful.
+          </p>
+          <p class="hero-description">
+            Creeper was never meant to cause harm, yet it marked the beginning
+            of a new era in computing. It opened the door to both innovation and
+            vulnerability. Its existence taught the world an important lesson:
+            in digital world, every line of code has power.
+          </p>
+        </div>
+
+        <!-- Column 2: Center Quote -->
+        <div class="quote-wrapper">
+          <div class="quote-box">
+            <p>
+              "The best defense against tomorrow's threats is what we learn from
+              today's history."
+            </p>
+          </div>
+        </div>
+
+        <!-- Column 3: Right Image -->
+        <div class="hero-image">
+          <img src="assets/computer.png" alt="First Computer Virus" />
+        </div>
       </div>
 
-      <div class="computer-container">
-        <img src="assets/computer.png" />
-      </div>
+      <!-- Section Title -->
+      <h3 class="section-title">- LASTING LESSONS -</h3>
 
+      <!-- Legacy Cards -->
       <section class="legacy-container">
         <div class="legacy-card">
-          <img
-            src="assets/brain.png"
-            alt="legacy-icon"
-            width="30"
-            height="30"
-          />
+          <img src="assets/brain.png" alt="brain-icon" width="40" height="40" />
           <h4>A STARTING POINT</h4>
           <p>
             It marked the beginning of computer viruses and malware in history.
@@ -55,10 +83,24 @@
 
         <div class="legacy-card">
           <img
+            src="assets/shield.png"
+            alt="shield-icon"
+            width="40"
+            height="40"
+          />
+          <h4>SECURITY AWARENESS</h4>
+          <p>
+            It reminded researchers and users that systems are never completely
+            invulnerable.
+          </p>
+        </div>
+
+        <div class="legacy-card">
+          <img
             src="assets/lightbulb.png"
-            alt="legacy-icon"
-            width="30"
-            height="30"
+            alt="lightbulb-icon"
+            width="40"
+            height="40"
           />
           <h4>LESSON LEARNED</h4>
           <p>
@@ -68,9 +110,18 @@
         </div>
 
         <div class="legacy-card">
+          <img src="assets/embed.png" alt="embed-icon" width="40" height="40" />
+          <h4>INNOVATION & RESEARCH</h4>
+          <p>
+            Creeper inspired the development of better tools, antivirus program,
+            and security practices.
+          </p>
+        </div>
+
+        <div class="legacy-card">
           <img
             src="assets/people.png"
-            alt="legacy-icon"
+            alt="people-icon"
             width="40"
             height="40"
           />
@@ -79,22 +130,39 @@
             Thanks to early lessons, we continue to build a safer digital world.
           </p>
         </div>
-
-        <blockquote class="quote-box">
-          <p>
-            <i
-              >"The best defense against tomorrow's threats is what we learn
-              from today's history."</i
-            >
-          </p>
-        </blockquote>
       </section>
+
+      <!-- Bottom Banner -->
+      <div class="bottom-banner">
+        <img
+          src="assets/pixel-star.png"
+          alt="pixel-star"
+          width="40"
+          height="40"
+        />
+        <p>
+          From a harmless experiment called Creeper, came a lifetime of
+          knowledge.
+        </p>
+      </div>
     </main>
 
     <footer>
-      <div class="footer-content">
-        <img src="assets/socials.png" alt="icon" width="20" height="20" />
+      <!-- Left Side: Copyright -->
+      <div class="footer-left">
         <p>&copy; 2026 The First Computer Virus. All Rights Reserved.</p>
+      </div>
+
+      <!-- Center: 3 Logos -->
+      <div class="footer-center">
+        <!-- Update the src paths to point to your actual social/logo images -->
+        <img src="assets/socials-fb.png" alt="logo" width="24" height="24" />
+        <img src="assets/socials-ig.png" alt="logo" width="24" height="24" />
+        <img src="assets/socials-x.png" alt="logo" width="24" height="24" />
+      </div>
+
+      <!-- Right Side: Developer Credit -->
+      <div class="footer-right">
         <p>Developed By Group 4.</p>
       </div>
     </footer>
