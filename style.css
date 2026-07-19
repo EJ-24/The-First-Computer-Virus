@@ -33,13 +33,25 @@ header {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-header .title {
-  margin-left: 10px;
+/* Container holding both the title and subtitle */
+header .title-wrapper {
+  margin-left: 15px;
   flex-grow: 1; /* Pushes the nav to the right */
+  text-align: left; /* Keeps the text aligned neatly next to the logo */
 }
 
+/* Main Heading */
+header .title {
+  font-size: 1.5rem;
+  margin: 0; /* Removes default spacing */
+  line-height: 1.2;
+}
+
+/* Subheading */
 header .small-title {
-  flex-grow: 1;
+  font-size: 0.9rem;
+  color: var(--accent-text-color); /* Applies your green accent color */
+  margin: 0; /* Removes default spacing */
 }
 
 nav ul {
@@ -50,14 +62,14 @@ nav ul {
 
 nav a {
   text-decoration: none;
-  color: #78b72d;
+  color: var(--primary-text-color);
   font-weight: semi-bold;
   transition: color 0.3s ease;
 }
 
 nav a:hover,
 nav a.active {
-  padding-bottom: 20px;
+  padding-bottom: 30px;
   color: var(--accent-text-color);
   border-bottom: 2px solid var(--accent-text-color);
 }
@@ -71,70 +83,180 @@ main {
   width: 100%;
 }
 
-.content-title-container {
-  text-align: center;
-  margin-bottom: 3rem;
+/* Hero Section: 3-Column Layout */
+.hero-section {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.5fr; /* Proportions: Text is medium, Quote is smallest, Image is largest */
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 1rem;
 }
 
-.content-title-container h2 {
-  font-size: 2.5rem;
+/* Typography for the Left Column */
+.overline {
   color: var(--accent-text-color);
+  font-size: 0.9rem;
   margin-bottom: 0.5rem;
-  flex-wrap: wrap; /* Allows the title to wrap on smaller screens */
+  letter-spacing: 1px;
 }
 
-.content-title-container p {
-  font-size: 1.2rem;
+.hero-title {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.title-primary {
+  color: var(--primary-text-color);
+}
+.title-accent {
+  color: var(--accent-text-color);
+}
+
+.hero-subtitle {
+  color: var(--accent-text-color);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-description {
+  font-size: 0.9rem;
+  color: #cccccc; /* Slightly dimmed white for readability */
+  max-width: 95%;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Center Quote Box */
+.quote-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.quote-box {
+  border: 1px solid var(--accent-text-color);
+  border-radius: 8px;
+  padding: 2.5rem 1.5rem;
+  position: relative; /* Required for the pseudo-element quote marks */
+  background-color: rgba(0, 0, 0, 0.3); /* Subtle dark fill */
+}
+
+.quote-box p {
+  color: var(--accent-text-color);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: left;
+  margin: 0;
+}
+
+/* Large CSS Quote Marks */
+.quote-box::before {
+  content: "“";
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  font-size: 4rem;
+  color: var(--accent-text-color);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.quote-box::after {
+  content: "”";
+  position: absolute;
+  bottom: -20px;
+  right: 15px;
+  font-size: 4rem;
+  color: var(--accent-text-color);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.title-primary {
   color: var(--primary-text-color);
 }
 
-.computer-container img {
-  height: auto;
+.title-accent {
+  color: var(--accent-text-color);
 }
 
-/* Legacy Cards Grid */
+/* Blockquote Overlap Styles */
+.quote-box {
+  background-color: var(--card-bg-color);
+  border-left: 5px solid var(--accent-text-color); /* Fixed missing highlight variable */
+  padding: 1.5rem;
+  font-size: 1.2rem;
+  border-radius: 4px;
+  box-shadow: -5px 10px 20px rgba(0, 0, 0, 0.4); /* Adds shadow so it pops off the image */
+
+  /* Overlap Magic */
+  position: relative;
+  width: 130%; /* Stretches past the left column, overlapping the image */
+  z-index: 3; /* Forces it to the very front */
+}
+
+/* Section Title */
+.section-title {
+  color: var(--accent-text-color);
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: normal;
+  letter-spacing: 2px;
+  font-size: 1.1rem;
+}
+
+/* Legacy Cards: 5-Column Grid */
 .legacy-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
-  align-items: start;
+  grid-template-columns: repeat(5, 1fr); /* Forces exactly 5 equal columns */
+  gap: 1.5rem;
+  align-items: stretch;
 }
 
 .legacy-card {
-  background-color: var(--card-bg-color);
-  padding: 2%;
+  border: 1px solid var(--accent-text-color); /* Green outline */
+  background-color: transparent; /* Removed heavy fill */
+  padding: 2rem 1rem;
   border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   text-align: center;
   transition: transform 0.3s ease;
 }
 
 .legacy-card:hover {
-  transform: translateY(-5px); /* Adds a subtle lift effect on hover */
+  transform: translateY(-5px);
 }
 
 .legacy-card h4 {
-  color: var(--accent-text-color);
-  margin-bottom: 0.5rem;
+  color: var(--primary-text-color);
+  font-size: 0.85rem;
+  margin: 1rem 0;
+  letter-spacing: 1px;
 }
 
 .legacy-card p {
-  color: var(--primary-text-color);
-  margin-bottom: 1rem;
+  color: #cccccc;
+  font-size: 0.8rem;
+  margin-bottom: 0;
 }
 
-/* Blockquote and Footer Styles */
-.quote-box {
-  grid-column: 1 / -1; /* Spans the entire grid */
-  background-color: var(--card-bg-color);
-  border-left: 5px solid var(--highlight-color);
-  padding: 1.5rem;
-  margin-top: 2rem;
-  font-size: 1.2rem;
-  text-align: center;
-  border-radius: 4px;
+/* Bottom Banner */
+.bottom-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 4rem;
+  padding-bottom: 2rem;
+  color: var(--accent-text-color);
+  font-size: 0.9rem;
+  font-style: italic;
 }
 
+/* Footer Layout */
 footer {
   background-color: var(--bg-color);
   color: var(--primary-text-color);
@@ -142,12 +264,68 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.5rem 1rem;
-  margin-top: auto; /* Pushes the footer to the bottom of the page */
+  padding: 1.5rem 3rem; /* Adjusted padding for better spacing */
+  margin-top: auto;
   width: 100%;
 }
 
-.footer-content p {
+/* Forces each section to take up exactly 33.3% of the footer */
+.footer-left,
+.footer-center,
+.footer-right {
+  flex: 1;
+}
+
+/* Alignments for the outer text blocks */
+.footer-left {
+  text-align: left;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-left p,
+.footer-right p {
   margin: 0;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
+  color: #cccccc; /* Dimmed the text slightly so it doesn't distract from the main content */
+}
+
+/* Centers the logos and adds space between them */
+.footer-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 1024px) {
+  .hero-section {
+    grid-template-columns: 1fr; /* Stacks hero content vertically */
+    text-align: center;
+  }
+  .quote-box::before,
+  .quote-box::after {
+    display: none; /* Optional: hides big quotes on mobile to save space */
+  }
+  .legacy-container {
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(200px, 1fr)
+    ); /* Wraps the 5 cards smoothly */
+  }
+}
+
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+  .footer-left,
+  .footer-right {
+    text-align: center;
+  }
 }
