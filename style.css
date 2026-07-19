@@ -1,0 +1,145 @@
+/* Global Variables and Resets */
+:root {
+  --bg-color: #000307;
+  --primary-text-color: #ffffff;
+  --accent-text-color: #78b72d;
+  --card-bg-color: #000708;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lucida Console", "Courier New", monospace;
+  background-color: var(--bg-color);
+  color: var(--primary-text-color);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Keeps the footer at the bottom of the page */
+}
+
+/* Header and Navigation Styles */
+header {
+  background-color: var(--card-bg-color);
+  color: var(--primary-text-color);
+  padding: 1rem 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header .title {
+  margin-left: 10px;
+  flex-grow: 1; /* Pushes the nav to the right */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem; /* Spaces out the nav items */
+}
+
+nav a {
+  text-decoration: none;
+  color: #78b72d;
+  font-weight: semi-bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  padding-bottom: 20px;
+  color: var(--accent-text-color);
+  border-bottom: 2px solid var(--accent-text-color);
+}
+
+/* Main Content Styles */
+main {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.content-title-container {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.content-title-container h2 {
+  font-size: 2.5rem;
+  color: var(--accent-text-color);
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap; /* Allows the title to wrap on smaller screens */
+}
+
+.content-title-container p {
+  font-size: 1.2rem;
+  color: var(--primary-text-color);
+}
+
+/* Legacy Cards Grid */
+.legacy-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+
+.legacy-card {
+  background-color: var(--card-bg-color);
+  padding: 2%;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.legacy-card:hover {
+  transform: translateY(-5px); /* Adds a subtle lift effect on hover */
+}
+
+.legacy-card h4 {
+  color: var(--accent-text-color);
+  margin-bottom: 0.5rem;
+}
+
+.legacy-card p {
+  color: var(--primary-text-color);
+  margin-bottom: 1rem;
+}
+
+/* Blockquote and Footer Styles */
+.quote-box {
+  grid-column: 1 / -1; /* Spans the entire grid */
+  background-color: var(--card-bg-color);
+  border-left: 5px solid var(--highlight-color);
+  padding: 1.5rem;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  text-align: center;
+  border-radius: 4px;
+}
+
+footer {
+  background-color: var(--bg-color);
+  color: var(--primary-text-color);
+  border-top: 1px solid var(--accent-text-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  margin-top: auto; /* Pushes the footer to the bottom of the page */
+  width: 100%;
+}
+
+.footer-content p {
+  margin: 0;
+  font-size: 0.8rem;
+}
