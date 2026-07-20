@@ -1,237 +1,592 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The First Computer Virus - Timeline</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viral History - Timeline</title>
+    <link rel="stylesheet" href="test.css">
 
-  <body>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+
+</head>
+<body>
+
+
     <!-- HEADER -->
     <header>
-      <img alt="web-icon" />
+        <div class="logo">
+            <img src="https://img.icons8.com/?size=100&id=58022&format=png&color=FFFFFF" class = "header-logo" alt="Website Logo">
+            <div class="logo-text">
+                <h2>VIRAL HISTORY</h2>
+                <p>The Dawn of Digital Threats</p>
+            </div>
+        </div>
 
-      <h3 class="title">The First Computer Virus</h3>
 
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="virus.html">The First Virus</a></li>
-          <li><a class="active" href="timeline.html">Timeline</a></li>
-          <li><a href="impact.html">Impact</a></li>
-          <li><a href="legacy.html">Legacy</a></li>
-          <li><a href="ref.html">References</a></li>
-        </ul>
-      </nav>
+        <nav>
+            <ul>
+                <li><a href="#introduction">Home</a></li>
+                <li><a href="#first-virus">The First Virus</a></li>
+                <li><a href="#page-title">Timeline</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#legacy">Legacy</a></li>
+                <li><a href="#reference">References</a></li>
+            </ul>
+        </nav>
     </header>
+
 
     <!-- MAIN CONTENT -->
     <main>
-      <!-- PAGE TITLE -->
-      <div class="content-title-container">
-        <img alt="timeline-icon" />
-
-        <div class="timeline-title">
-          <h2>TIMELINE OF KEY EVENTS</h2>
-
-          <p>
-            Explore the important milestones that shaped the history of computer
-            viruses and cybersecurity.
-          </p>
+        <!-- HOMEPAGE -->
+        <div id = "introduction">
+            <h3>The History of the</h3>
+                <h1>First Computer</h1>
+                    <h1>Virus</h1>
+                        <p>
+                            Discover the fascinating story of the world's first computer virus, Creeper.
+                            Created in 1971 as a harmless experiment, it became the starting point of
+                            computer security and inspired the development of the first antivirus software.
+                            Explore how this simple program shaped the future of cybersecurity.
+                        </p>
         </div>
-      </div>
+                            <br><br>
 
-      <!-- TIMELINE -->
-      <section class="timeline-container">
-        <div class="vertical-line"></div>
+                <section id="first-virus">
+                        <center><h2>What Was the First Computer Virus?</h2></center>
+                        <p>
+                            The first computer virus was <strong>Creeper</strong>, created by Bob Thomas in
+                            1971. It was designed as an experiment to demonstrate that a self-replicating
+                            program could move between computers connected through ARPANET, the early version
+                            of the Internet. Instead of causing damage, Creeper simply displayed the message,
+                            "I'm the Creeper: Catch me if you can!"
+                    </p>
+            </section>
+                    <div id="theCreator">
+                                <img src="https://beaver.my/wp-content/uploads/2023/04/John-von-Neumann-CREEPER-min-1024x536.png"
+                                                            alt="Bob Thomas" height="200">
+                                <figcaption> Bob Thomas, creator of the Creeper program (1971). </figcaption>
+                    </div>
+                                    <br><br>
 
-        <!-- EVENT 1 -->
-        <div class="timeline-event">
-          <div class="timeline-dot"></div>
+                                <section id="dy-Know">
+                                            <h2>Did You Know?</h2>
+                                        <p>
+                                            The first computer virus, <strong>Creeper</strong>, did not damage files or steal
+                                            personal information. It was created as an experiment to show that a program
+                                            could move from one computer to another through a network. When it reached a
+                                            computer, it displayed the message:
+                                        </p>
+                                    <h4>   "I'm the Creeper: Catch me if you can!" </h4>
+                            </section>
 
-          <div class="timeline-card">
-            <div class="icon">
-              <img src="insert image here" alt="Computer Icon" />
+                                            <br>
+                            <section id="learn-section">
+                                    <h2>Why Learn About It?</h2>
+                                <p>
+                                    Learning about the first computer virus helps us understand how cybersecurity
+                                    began. Although Creeper was harmless, it showed that self-replicating programs
+                                    were possible. This led researchers to develop the first antivirus software and
+                                    inspired new ways to protect computers from modern cyber threats.
+                                </p>
+                        </section>
+
+        <!-- FIRST VIRUS -->
+        <section id="first-virus-hero" class = "hero">
+        <div class="hero-text">
+            <h1>THE FIRST VIRUS</h1>
+            <h2>The Creeper</h2>
+
+            <p>The first computer virus known as "Creeper", was created <br>
+            in the early 1970s by Bob Thomas, an engineer at BBN <br> Technologies. <br> <br>
+            Creeper wasn't designed to destroy. It was an experiment <br> to see if a program could move across <br>
+            ARPANET, the predecessor of the Internet.<br> <br>
+            When Creeper ran, it displayed a simple message:</p><br>
+
+            <div class="message-box">
+                <p>I'M THE CREEPER, CATCH ME IF YOU CAN!</p>
             </div>
-
-            <div class="event-content">
-              <span class="year">1949</span>
-
-              <h2>The Idea of Self-Replicating Programs</h2>
-
-              <p>
-                Long before computer viruses existed, mathematician John von
-                Neumann introduced the theory of self-replicating automata. His
-                research showed that computer programs could theoretically
-                reproduce themselves, laying the foundation for future
-                experiments in self-replicating software.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- EVENT 2 -->
-        <div class="timeline-event">
-          <div class="timeline-dot"></div>
-
-          <div class="timeline-card">
-            <div class="icon">
-              <img src="insert image here" alt="Computer Icon" />
-            </div>
-
-            <div class="event-content">
-              <span class="year">1971</span>
-
-              <h2>The Birth of Creeper</h2>
-
-              <p>
-                Bob Thomas, an engineer at BBN Technologies, created Creeper as
-                an experiment on ARPANET. Instead of damaging computers, it
-                demonstrated that a program could move from one computer to
-                another automatically while continuing to run.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- EVENT 3 -->
-        <div class="timeline-event">
-          <div class="timeline-dot"></div>
-
-          <div class="timeline-card">
-            <div class="icon">
-              <img src="insert image here" alt="Network Icon" />
-            </div>
-
-            <div class="event-content">
-              <span class="year">1971</span>
-
-              <h2>Creeper Travels Through ARPANET</h2>
-
-              <p>
-                Creeper spread between DEC PDP-10 computers connected through
-                ARPANET. Each time it infected a new machine, it displayed the
-                message, "I'M THE CREEPER: CATCH ME IF YOU CAN." Although
-                harmless, it became the first known self-replicating program
-                capable of spreading across a network.
-              </p>
-            </div>
-          </div>
         </div>
 
-        <!-- EVENT 4 -->
-        <div class="timeline-event">
-          <div class="timeline-dot"></div>
+        <div class="code-card">
+            <div class="paper">
+                <div class="paperclip"></div>
 
-          <div class="timeline-card">
-            <div class="icon">
-              <img src="insert image here" alt="Shield Icon" />
+
+                <h4>CREEPER - BBN </h4>
+                <h5>A SIMPLE PROGRAM - WRITTEN BY BOB THOMAS</h5>
+
+
+        <pre>
+        .ORIG 1000
+
+
+        MOVE .MOD, 1
+        JSR .PRINT
+        JMP .NEXT
+
+
+        .MSG,  I'M THE CREEPER, CATCH ME IF YOU CAN!
+        .NEXT, .
+        .PRINT, ;;
+        .END ;
+        </pre>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="key-facts-section">
+        <h3 class="section-title">KEY FACTS</h3>
+
+
+
+
+        <div class="key-facts">
+            <div class="fact">
+                <span class="fact-icon">
+                    <img src="https://cdn-icons-png.flaticon.com/128/1384/1384582.png">
+                </span><p>Created in<br>1971</p>
             </div>
 
-            <div class="event-content">
-              <span class="year">1972</span>
 
-              <h2>The First Antivirus is Born</h2>
-
-              <p>
-                To stop Creeper, Ray Tomlinson created Reaper, a program
-                designed specifically to locate and remove Creeper from infected
-                computers. Reaper became the world's first antivirus software
-                and marked the beginning of cybersecurity.
-              </p>
+            <div class="fact">
+                <span class="fact-icon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoLoGDgwckml4ODZWjL7MwqYw7nuKZ0HD45FO8RggTaA&s=10">
+                </span><p>Creator:<br>Bob Thomas</p>
             </div>
-          </div>
+
+
+            <div class="fact">
+                <span class="fact-icon">
+                    <img src="https://cdn-icons-png.flaticon.com/128/17866/17866588.png">
+                </span><p>Spread via<br>ARPANET</p>
+            </div>
+
+
+            <div class="fact">
+                <span class="fact-icon">
+                    <img src="https://cdn-icons-png.flaticon.com/128/1689/1689356.png">
+                </span><p>Displayed a<br>message</p>
+            </div>
+
+
+            <div class="fact">
+                <span class="fact-icon">
+                    <img src="https://cdn-icons-png.flaticon.com/128/13179/13179401.png">
+                </span><p>Not designed<br>to harm</p>
+            </div>
+
+
         </div>
 
-        <!-- EVENT 5 -->
-        <div class="timeline-event">
-          <div class="timeline-dot"></div>
-
-          <div class="timeline-card">
-            <div class="icon">
-              <img src="insert image here" alt="Floppy Disk Icon" />
-            </div>
-
-            <div class="event-content">
-              <span class="year">1982</span>
-
-              <h2>Elk Cloner Infects Personal Computers</h2>
-
-              <p>
-                Rich Skrenta created Elk Cloner, one of the first computer
-                viruses to infect personal computers. It spread through Apple II
-                floppy disks and showed that malware could move beyond research
-                networks and affect everyday computer users.
-              </p>
-            </div>
-          </div>
+        <div class="did-you-know">
+            <h3>DID YOU KNOW?</h3>
+            <p>Creeper was eventually followed by the Reaper created as the "counterpart" to delete Creeper
+                <br> from infected systems. This was the first "antivirus" program in history!
+            </p>
         </div>
 
-        <!-- EVENT 6 -->
-        <div class="timeline-event">
-          <div class="timeline-dot"></div>
+        <!-- PAGE TITLE // TIMELINE -->
+        <section id="page-title">
+            <img src="https://cdn-icons-png.magnific.com/256/15984/15984337.png?semt=ais_white_label" class = "timeline-icon" alt="Timeline Icon">
+            <h1>TIMELINE OF KEY EVENTS</h1>
+        </section>
 
-          <div class="timeline-card">
-            <div class="icon">
-              <img src="insert image here" alt="Virus Icon" />
+
+        <!-- TIMELINE -->
+        <section class="timeline">
+
+            <!-- EVENT 1 -->
+            <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="icon">
+                        <img src="https://static.vecteezy.com/system/resources/thumbnails/014/387/475/small/notebook-icon-3d-design-for-application-and-website-presentation-png.png" alt="Computer Icon">
+                    </div>
+                    <div class="event-content">
+                        <span class="year">1949</span>
+                        <h2>The Idea of Self-Replicating Programs</h2>
+                        <p>
+                            Long before computer viruses existed, mathematician
+                            John von Neumann introduced the theory of
+                            self-replicating automata. His research showed that
+                            computer programs could theoretically reproduce
+                            themselves, laying the foundation for future
+                            experiments in self-replicating software.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="event-content">
-              <span class="year">1988</span>
 
-              <h2>The Morris Worm Incident</h2>
-
-              <p>
-                Graduate student Robert Tappan Morris released the Morris Worm
-                onto the Internet. Although it was intended as an experiment,
-                the worm spread uncontrollably and disabled thousands of
-                computers, becoming one of the first major cybersecurity
-                incidents in history.
-              </p>
+            <!-- EVENT 2 -->
+            <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/755/755037.png" alt="Computer Icon">
+                    </div>
+                    <div class="event-content">
+                        <span class="year">1971</span>
+                        <h2>The Birth of Creeper</h2>
+                        <p>
+                            Bob Thomas, an engineer at BBN Technologies,
+                            created Creeper as an experiment on ARPANET.
+                            Instead of damaging computers, it demonstrated
+                            that a program could move from one computer to
+                            another automatically while continuing to run.
+                        </p>
+                    </div>
+                </div>
             </div>
-          </div>
+
+
+            <!-- EVENT 3 -->
+            <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="icon">
+                        <img src="https://freepngimg.com/download/minecraft/24228-4-creeper-file.png" alt="Network Icon">
+                    </div>
+                    <div class="event-content">
+                        <span class="year">1971</span>
+                        <h2>Creeper Travels Through ARPANET</h2>
+                        <p>
+                            Creeper spread between DEC PDP-10 computers
+                            connected through ARPANET. Each time it infected
+                            a new machine, it displayed the message,
+                            "I'M THE CREEPER: CATCH ME IF YOU CAN."
+                            Although harmless, it became the first known
+                            self-replicating program capable of spreading
+                            across a network.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EVENT 4 -->
+            <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2333/2333316.png" alt="Shield Icon">
+                    </div>
+                    <div class="event-content">
+                        <span class="year">1972</span>
+                        <h2>The First Antivirus is Born</h2>
+                        <p>
+                            To stop Creeper, Ray Tomlinson created Reaper,
+                            a program designed specifically to locate and
+                            remove Creeper from infected computers.
+                            Reaper became the world's first antivirus
+                            software and marked the beginning of cybersecurity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EVENT 5 -->
+            <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/7063/7063204.png" alt="Floppy Disk Icon">
+                    </div>
+                    <div class="event-content">
+                        <span class="year">1982</span>
+                        <h2>Elk Cloner Infects Personal Computers</h2>
+                        <p>
+                            Rich Skrenta created Elk Cloner, one of the first
+                            computer viruses to infect personal computers.
+                            It spread through Apple II floppy disks and showed
+                            that malware could move beyond research networks
+                            and affect everyday computer users.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EVENT 6 -->
+            <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/559/559402.png" alt="Virus Icon">
+                    </div>
+                    <div class="event-content">
+                        <span class="year">1988</span>
+                        <h2>The Morris Worm Incident</h2>
+                        <p>
+                            Graduate student Robert Tappan Morris released
+                            the Morris Worm onto the Internet. Although it
+                            was intended as an experiment, the worm spread
+                            uncontrollably and disabled thousands of computers,
+                            becoming one of the first major cybersecurity
+                            incidents in history.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- EVENT 7 -->
+            <div class="timeline-event">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="icon">
+                        <img src="https://cdn-icons-png.flaticon.com/512/616/616616.png" alt="Globe Icon">
+                    </div>
+                    <div class="event-content">
+                        <span class="year">2000s–Today</span>
+                        <h2>The Modern Cybersecurity Era</h2>
+                        <p>
+                            Computer viruses have evolved into sophisticated
+                            cyber threats, including ransomware, spyware,
+                            worms, and advanced malware. Today, governments,
+                            businesses, and individuals rely on antivirus
+                            software, firewalls, encryption, and artificial
+                            intelligence to defend against increasingly
+                            complex cyber attacks.
+                        </p>
+                    </div>
+                </div>
+        </section>
+
+        <!-- IMPACT -->
+            <section id="impact">
+            <div id="content-title-container">
+                <h2>THE IMPACT OF COMPUTER VIRUSES</h2>
+                <p>
+                    The Creeper program had a significant impact on the history of computing and cybersecurity despite being a harmless experiment. 
+                    Created in 1971, it became the first known self-replicating program to spread across the ARPANET, proving that software could move automatically between networked computers. 
+                    Although it did not damage files or steal information, Creeper demonstrated the potential risks of interconnected systems and inspired the development of Reaper, the first antivirus-like program designed to detect and remove it. 
+                    This experiment raised awareness of the need for computer security, influenced the study of self-replicating software, and laid the foundation for modern cybersecurity practices. 
+                </p>
+            </div>
+
+            <section class="impact-container">
+                <div class="impact-list">
+                    <div class="impact-card">
+                        <img src = "https://cdn-icons-png.flaticon.com/128/1072/1072187.png">
+                        <div class="impact-deets">
+                            <h4>RAISED AWARENESS</h4>
+                            <p>
+                                Creeper has proven the need for cybersecurity and anti-viruses. It raised concerns about the fragility of softwares and computer systems. 
+                                The development of the virus led to a an era of safety and pre-cautions in the digital world. 
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="impact-card">
+                        <img src = "https://cdn-icons-png.flaticon.com/128/15144/15144874.png">
+                        <div class="impact-deets">
+                            <h4>BIRTH OF CYBERSECURITY</h4>
+                            <p>It led to the creation of antivirus programs and
+                                cybersecurity practices.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="impact-card">
+                        <img src = "https://cdn-icons-png.flaticon.com/128/11485/11485544.png">
+                        <div class="impact-deets">
+                            <h4>CHANGED TECHNOLOGY</h4>
+                            <p>Encouraged the development of safer systems,
+                                stronger networks, and better protections.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="impact-card">
+                        <img src = "https://cdn-icons-png.flaticon.com/128/11494/11494033.png">
+                        <div class="impact-deets">
+                            <h4>ONGOING CHALLENGE</h4>
+                            <p>Viruses continue to evolve, reminding us that
+                                cybersecurity is an ongoing battle.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            </section>
+
+        <!-- LEGACY -->
+        <section id = "legacy">
+            <div class="legacy-hero-section">
+        <!-- Column 1: Left Text -->
+        <div class="hero-text">
+        <p class="overline">- THE LEGACY</p>
+        <h2 class="legacy-hero-title">
+            <span class="title-primary">THE LEGACY OF THE</span><br />
+            <span class="title-accent">FIRST COMPUTER VIRUS</span>
+        </h2>
+        <p class="legacy-hero-subtitle">
+            Creeper may be simple, but its legacy is powerful.
+        </p>
+        <p class="legacy-hero-description">
+            Creeper was never meant to cause harm, yet it marked the beginning
+            of a new era in computing. It opened the door to both innovation and
+            vulnerability. Its existence taught the world an important lesson:
+            in digital world, every line of code has power.
+        </p>
         </div>
 
-        <!-- EVENT 7 -->
-        <div class="timeline-event">
-          <div class="timeline-dot"></div>
 
-          <div class="timeline-card">
-            <div class="icon">
-              <img src="insert image here" alt="Globe Icon" />
-            </div>
-
-            <div class="event-content">
-              <span class="year">2000s–Today</span>
-
-              <h2>The Modern Cybersecurity Era</h2>
-
-              <p>
-                Computer viruses have evolved into sophisticated cyber threats,
-                including ransomware, spyware, worms, and advanced malware.
-                Today, governments, businesses, and individuals rely on
-                antivirus software, firewalls, encryption, and artificial
-                intelligence to defend against increasingly complex cyber
-                attacks.
-              </p>
-            </div>
-          </div>
+        <!-- Column 2: Center Quote -->
+        <div class="legacy-quote-wrapper">
+        <div class="legacy-quote-box">
+            <p>
+            "The best defense against tomorrow's threats is what we learn from
+            today's history."
+            </p>
         </div>
-      </section>
+        </div>
+
+
+        <!-- Column 3: Right Image -->
+        <div class="legacy-hero-image">
+        <img src="assets/computer.png" alt="First Computer Virus" />
+        </div>
+    </div>
+
+
+    <!-- Section Title -->
+    <h3 class="legacy-section-title">- LASTING LESSONS -</h3>
+
+
+    <!-- Legacy Cards -->
+    <section class="legacy-container">
+        <div class="legacy-card">
+        <img src="https://img.icons8.com/?size=100&id=61864&format=png&color=FFFFFF" alt="brain-icon" width="40" height="40" />
+        <h4>A STARTING POINT</h4>
+        <p>
+            It marked the beginning of computer viruses and malware in history.
+        </p>
+        </div>
+
+
+        <div class="legacy-card">
+        <img
+            src="https://img.icons8.com/?size=100&id=884&format=png&color=FFFFFF"
+            alt="shield-icon"
+            width="40"
+            height="40"
+        />
+        <h4>SECURITY AWARENESS</h4>
+        <p>
+            It reminded researchers and users that systems are never completely
+            invulnerable.
+        </p>
+        </div>
+
+
+        <div class="legacy-card">
+        <img
+            src="https://img.icons8.com/?size=100&id=24880&format=png&color=FFFFFF"
+            alt="lightbulb-icon"
+            width="40"
+            height="40"
+        />
+        <h4>LESSON LEARNED</h4>
+        <p>
+            It taught us the importance of security, monitoring, and responsible
+            innovation.
+        </p>
+        </div>
+
+
+        <div class="legacy-card">
+        <img src="https://img.icons8.com/?size=100&id=11240&format=png&color=FFFFFF" alt="embed-icon" width="40" height="40" />
+        <h4>INNOVATION & RESEARCH</h4>
+        <p>
+            Creeper inspired the development of better tools, antivirus program,
+            and security practices.
+        </p>
+        </div>
+
+
+        <div class="legacy-card">
+        <img
+            src="https://img.icons8.com/?size=100&id=59220&format=png&color=FFFFFF"
+            alt="people-icon"
+            width="40"
+            height="40"
+        />
+        <h4>A SAFER FUTURE</h4>
+        <p>
+            Thanks to early lessons, we continue to build a safer digital world.
+        </p>
+        </div>
+    </section>
+
+
+    <!-- Bottom Banner -->
+    <div class="bottom-banner">
+        <img
+        src="https://img.icons8.com/?size=100&id=7510&format=png&color=FFFFFF"
+        alt="pixel-star"
+        width="40"
+        height="40"
+        />
+        <p>
+            From a harmless experiment called Creeper, came a lifetime of
+            knowledge.
+        </p>
+    </div>
+        </section>
+
+        <section id = "reference">
+        <div class="content-title-container">
+
+                <div class="ref-title">
+                    <h2>REFERENCES</h2>
+                    <p>Sources used to create this website.
+                    </p>
+                </div>
+            </div>
+
+            <section class="ref-container">
+                <div class="ref-card">
+                    <a href="https://ybpyt.neocities.org/thecreepervirus">
+                        <img src="https://img.icons8.com/?size=100&id=8TPeFwZqKknx&format=png&color=FFFFFF">
+                    </a>
+
+                    <div class="ref-deets">
+                        <p>Denning, P. J. (1989, September 20). The ARPANET after twenty years. NASA Technical Reports Server (NTRS).<a href="https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19920002477.pdf" target="_blank">https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19920002477.pdf</a></p>
+                    </div>
+
+                    <div class="ref-deets">
+                        <p>Meltzer, T., & Phillips, S. (2017, November 25). From the first email to the first YouTube video: a definitive internet history. The Guardian.<a href="https://www.theguardian.com/technology/2009/oct/23/internet-history" target="_blank">https://www.theguardian.com/technology/2009/oct/23/internet-history</a></p>
+                    </div>
+
+                    <div class="ref-deets">
+                        <p>Ray Tomlinson: The Early Days of Email - CHM Revolution. (n.d.).<a href="https://www.computerhistory.org/revolution/the-web/20/377/2329" target="_blank">https://www.computerhistory.org/revolution/the-web/20/377/2329</a></p>
+                    </div>
+
+                </div>
+            </section>
+        </section>
+
     </main>
+
 
     <!-- FOOTER -->
     <footer>
-      <div class="footer-left">
-        <img src="insert image here" alt="Footer Logo" />
-
-        <p>© 2024 Viral History. All Rights Reserved.</p>
-      </div>
-
-      <div class="footer-right">
-        <p>Made by Group 1</p>
-      </div>
+        <div class="footer-left">
+            <img src="https://img.icons8.com/?size=100&id=58022&format=png&color=FFFFFF" class = "footer-logo" alt="Footer Logo">
+            <p>© 2024 Viral History. All Rights Reserved. Made by Group 4.</p>
+        </div>
     </footer>
-  </body>
+</body>
 </html>
